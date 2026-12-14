@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read a curated Aster 0.10.0 sample set. No boot, network, or guest writes.
+"""Read Aster 0.10.1 and 0.10.0 samples. No boot, network, or guest writes.
 
 Default: Python 3.11+, Pillow. --image: additionally numpy, libsndfile,
 soundfile and ffmpeg. Only use trusted, pristine lab data and a clean VDI.
@@ -321,10 +321,53 @@ def sound(image):
         print("Record consistency only; pass --image with the clean reference VDI to decode audio.")
 
 
+def patch_release():
+    """Recheck published samples; no clipboard, API or live machine needed."""
+    import csv
+    folder = ROOT / "results/0.10.1"
+    verify(folder, "SHA256SUMS", True)
+    for suffix, digest in [
+        ("Guide.pdf", "d15ed5c453bf2c6e245c3c3c086ecb95e6aaa367b10f3dda02f66b54b7a22880"),
+        ("QuickStart.html", "0382856833474922e9872880211e46a9a7efa72e353536887a9be1d4b62cbf6c"),
+    ]:
+        need(sha(ROOT / "guides" / ("Aster-0.10.1-" + suffix)) == digest, suffix)
+    with (folder / "POINTER.tsv").open(encoding="utf-8", newline="") as f:
+        rows = list(csv.DictReader(f, delimiter="\t"))
+    samples = {(r["case"], r["sample"]): r for r in rows}
+    need(len(rows) == len(samples) == 45, "sample identity")
+    need(Counter((r["version"], r["matches"], r["host_visible_pixels"]) for r in rows) == {
+        ("0.10.0", "0", "0"): 4, ("0.10.1", "150", "0"): 36,
+        ("0.10.1", "12", "0"): 1, ("0.10.1", "-", "94"): 4,
+    }, "pointer counts")
+    crop = []
+    for stem, key in (("100", "control"), ("101", "enable")):
+        with Image.open(folder / ("pointer-" + stem + ".png")) as pic:
+            rgb = pic.convert("RGB")
+        small = rgb.resize((128, 100), Image.Resampling.NEAREST)
+        need(small.resize((512, 400), Image.Resampling.NEAREST).tobytes() == rgb.tobytes(), stem)
+        entry = samples[(key, "4")]
+        need((entry["tip_x"], entry["tip_y"]) == ("55", "139"), "tip")
+        raw = small.crop((55, 43, 68, 64)).tobytes()
+        need(hashlib.sha256(raw).hexdigest() == entry["rect_rgb_sha256"], key)
+        crop.append(small)
+    with Image.open(folder / "pointer-frame.png") as frame:
+        need(frame.size == (1280, 800), "guest size")
+        need(frame.convert("RGB").crop((0, 96, 128, 196)).tobytes() == crop[1].tobytes(), "crop")
+    changed = [(x, y) for y in range(100) for x in range(128)
+               if crop[0].getpixel((x, y)) != crop[1].getpixel((x, y))]
+    need(len(changed) == 150 and all(55 <= x < 68 and 43 <= y < 64 for x, y in changed), "diff")
+    need({crop[1].getpixel(p) for p in changed} == {(255,) * 3, (16,) * 3}, "arrow colors")
+    text = (folder / "README.md").read_text(encoding="utf8").split("```text\n", 1)[1].split("\n```", 1)[0]
+    need(len(text.encode()) == 39 and hashlib.sha256(text.encode()).hexdigest() ==
+         "04f0e74975faba5b1e7584b605f25d89fa3e8a48b8e5c056150bb84ccf21b712", "practice text")
+    print("0.10.1: guides, 45 observations, crop, 150 arrow pixels and 39 B exercise text OK")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--image", type=Path)
     a = parser.parse_args()
+    patch_release()
     verify(LAB, "MATCH.sha256", False)
     verify(DATA, "SHA256SUMS", True)
     browser()
