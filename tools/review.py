@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Read Aster 0.10.1 and 0.10.0 samples. No boot, network, or guest writes.
+"""Check the Aster 0.11.0 guide and the 0.10.1 and 0.10.0 samples. No boot, network, or guest writes.
 
 Default: Python 3.11+, Pillow. --image: additionally numpy, libsndfile,
 soundfile and ffmpeg. Only use trusted, pristine lab data and a clean VDI.
@@ -321,6 +321,23 @@ def sound(image):
         print("Record consistency only; pass --image with the clean reference VDI to decode audio.")
 
 
+def night_crossing():
+    """Digests of the release HTML and the three images in its source tag."""
+    expected = {
+        "guides/Aster-0.11.0-QuickStart.html":
+            "57e98088db1a96ea95ee50e0c8bd86feab4c20a9531cac29d54941eca1d4561d",
+        "covers/night-110.webp":
+            "d0c04918abe1fc037ae65b82eb5393d5ff20d3434db983106c4001b44a2bd7ce",
+        "covers/looks-110.webp":
+            "20a029327163198b6b865d13c73552d367d7a6015e387add6af431b324511003",
+        "covers/page-110.webp":
+            "5bf24b6c40474c2dcb23249157debcce8aa85b6f5646022b1882d9a80732f31a",
+    }
+    for name, value in expected.items():
+        need(sha(ROOT / name) == value, name)
+    print("0.11.0: offline QuickStart and three source images OK")
+
+
 def patch_release():
     """Recheck published samples; no clipboard, API or live machine needed."""
     import csv
@@ -367,6 +384,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--image", type=Path)
     a = parser.parse_args()
+    night_crossing()
     patch_release()
     verify(LAB, "MATCH.sha256", False)
     verify(DATA, "SHA256SUMS", True)
