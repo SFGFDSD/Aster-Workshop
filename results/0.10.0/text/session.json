@@ -1,0 +1,33 @@
+{
+  "environment": "VirtualBox 7.2.22 r175245 / Linux x86-64 / IEM / X11 / 992 MiB / Null",
+  "input_vdi": "883027e441c6cf9cd53b9ae4813e2d6a25ac36d4808030c503da0210acc14149",
+  "fixed": "9f9952c3e58b92fbc0fea00e125e1df0937be84f113f128869eb06813e9ebca3",
+  "page": "e8eb0172129449799bfd2cfdc26738f8e0b446b7ce35c7c2eb65bfe313a2ec32",
+  "s5": true,
+  "warp": false,
+  "passed": true,
+  "reason": [],
+  "host": {
+    "original": "Fold 窗沿\n测试中文",
+    "copy": "Fold 窗沿\n测试中文\na20",
+    "anchor": "Clipboard anchor",
+    "cut": "Fold 窗沿\n测试中文\na20"
+  },
+  "host_monotonic_seconds": {
+    "original": 149.1,
+    "copy": 864.2,
+    "anchor": 904.4,
+    "cut": 953.0
+  },
+  "shots": {
+    "focus": 24,
+    "paste": 38,
+    "end": 39,
+    "typed": 65,
+    "selected": 74,
+    "cleared": 78,
+    "selection": 5,
+    "copied": 6,
+    "cut": 7
+  }
+}

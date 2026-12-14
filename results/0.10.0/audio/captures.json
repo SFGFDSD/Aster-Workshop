@@ -1,0 +1,82 @@
+[
+  {
+    "stage": "development",
+    "name": "before-desk.flac",
+    "route": "desk",
+    "system": "992d698befa5857f91d4e35093e227a6fb612ba9a8b67c2ffd182701f01cafb1",
+    "sha256": "94ea21da8da3ae298e47a47b1ce1b1488934846b4efb9e361a13b2f4d704c995",
+    "pcm": "809e517f418c2612d05c1ea749b0672f997f9fa5fc14bd9ee3c22d086dd69788",
+    "lag": 414,
+    "overlap": 705186,
+    "lr": [
+      0.595102841,
+      0.60741676
+    ],
+    "longest_zero": 581,
+    "passed": false
+  },
+  {
+    "stage": "release",
+    "name": "desk-1.flac",
+    "route": "desk",
+    "system": "9f9952c3e58b92fbc0fea00e125e1df0937be84f113f128869eb06813e9ebca3",
+    "sha256": "463218f1ea62f7058c47bb71725d426d37967a15865651a25eb8862905b28ff8",
+    "pcm": "777fc20593159d5fbeda341da87b0df4ffd366e035e72a7ea6ef611466746c49",
+    "lag": 941,
+    "overlap": 704659,
+    "lr": [
+      0.999913385,
+      0.999918686
+    ],
+    "longest_zero": 29,
+    "passed": true
+  },
+  {
+    "stage": "release",
+    "name": "dual-1.flac",
+    "route": "dual",
+    "system": "9f9952c3e58b92fbc0fea00e125e1df0937be84f113f128869eb06813e9ebca3",
+    "sha256": "3c4cf659c916cc6153aea2ee54458689278aaa7127afd024a45ee5ee94b271bb",
+    "pcm": "d2607969106a732af62ab46600820506dbf2fb13d149e9440ec59e8f0c054658",
+    "lag": 0,
+    "overlap": 705600,
+    "lr": [
+      0.99999983,
+      0.999999841
+    ],
+    "longest_zero": 29,
+    "passed": true
+  },
+  {
+    "stage": "release",
+    "name": "desk-2.flac",
+    "route": "desk",
+    "system": "9f9952c3e58b92fbc0fea00e125e1df0937be84f113f128869eb06813e9ebca3",
+    "sha256": "d34a5b7e049779b97c5ed61bb90265ce3839752eceb64e8c5a7da610e707f99b",
+    "pcm": "9ea15995cf0ddd3eb83f6b4ceeda3d85c46c3df4c6313e2e38e6dca7a077e7fe",
+    "lag": 941,
+    "overlap": 704659,
+    "lr": [
+      0.999913385,
+      0.999918686
+    ],
+    "longest_zero": 29,
+    "passed": true
+  },
+  {
+    "stage": "release",
+    "name": "dual-2.flac",
+    "route": "dual",
+    "system": "9f9952c3e58b92fbc0fea00e125e1df0937be84f113f128869eb06813e9ebca3",
+    "sha256": "b6ef16408cb0ebe8abced6bfcfffe43bda3b090ee81118722d5bd126db8154b9",
+    "pcm": "2db5d09a398847d3e8a6ccfb947680ad1f41a2260fa733adb88e31a14dee45d2",
+    "lag": 0,
+    "overlap": 705600,
+    "lr": [
+      0.99999983,
+      0.999999841
+    ],
+    "longest_zero": 29,
+    "passed": true
+  }
+]

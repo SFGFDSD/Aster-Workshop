@@ -1,0 +1,41 @@
+{
+  "environment": "VirtualBox 7.2.22 r175245 / Linux x86-64 / IEM / X11 / Qt / 992 MiB / Null",
+  "clean_vdi": "c2c24c74e22cc8052d4d55c5f4e5408751d2f024ffac367924ddc1a624f74d77",
+  "fixed": "9f9952c3e58b92fbc0fea00e125e1df0937be84f113f128869eb06813e9ebca3",
+  "s5": true,
+  "generation": 8,
+  "warp": false,
+  "qt": [
+    "1537x873",
+    "2560x1440",
+    "1537x873",
+    "1920x1080",
+    "1280x800"
+  ],
+  "scan": [
+    "1537x873",
+    "2560x1440",
+    "1537x873",
+    "1920x1080",
+    "1280x800"
+  ],
+  "desktop": [
+    "1537x873",
+    "2560x1440",
+    "1537x873",
+    "1920x1080",
+    "1280x800"
+  ],
+  "host": [
+    "Guest disabled",
+    "Fold 窗沿\n测试中文\na20",
+    "Guest closed",
+    "Restarted 已重开"
+  ],
+  "files": {
+    "db.txt": "no",
+    "link.txt": "Fold 窗沿\n测试中文\na20",
+    "off.txt": "ok",
+    "back.txt": "Restarted 已重开"
+  }
+}

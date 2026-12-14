@@ -1,0 +1,711 @@
+{
+  "note": "One row per inspected full-guest disk instance; not a count of successful test cases. Includes the failed read-only startup, short boot checks and selection replays. Excludes the kernel-only fixtures and the failed development builds. Prior source boots are listed with their own editions.",
+  "clean_vdi": "c2c24c74e22cc8052d4d55c5f4e5408751d2f024ffac367924ddc1a624f74d77",
+  "system": "9f9952c3e58b92fbc0fea00e125e1df0937be84f113f128869eb06813e9ebca3",
+  "records": [
+    {
+      "set": "VirtualBox / Qt",
+      "exercise": "desktop",
+      "phase": "run",
+      "guest": "0.10.0",
+      "entries": 10,
+      "generation": 8,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "VirtualBox / SDK",
+      "exercise": "Window.html",
+      "phase": "run",
+      "guest": "0.10.0",
+      "entries": 9,
+      "generation": 5,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / screen",
+      "exercise": "VGA modes",
+      "phase": "run",
+      "guest": "0.10.0",
+      "entries": 6,
+      "generation": 1,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / desktop",
+      "exercise": "selection-startup-failure",
+      "phase": "work",
+      "guest": "0.10.0",
+      "entries": 2,
+      "generation": 1,
+      "normal_s5_marker": false,
+      "prism_read_errors": 0,
+      "context": "initial-read-only-test-failure"
+    },
+    {
+      "set": "QEMU / desktop",
+      "exercise": "web-to-notes",
+      "phase": "work",
+      "guest": "0.10.0",
+      "entries": 11,
+      "generation": 6,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / desktop",
+      "exercise": "third-party-viewer",
+      "phase": "run",
+      "guest": "0.10.0",
+      "entries": 13,
+      "generation": 4,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / desktop",
+      "exercise": "form",
+      "phase": "run",
+      "guest": "0.10.0",
+      "entries": 12,
+      "generation": 4,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / desktop",
+      "exercise": "tab",
+      "phase": "run",
+      "guest": "0.10.0",
+      "entries": 15,
+      "generation": 6,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / desktop",
+      "exercise": "app",
+      "phase": "run",
+      "guest": "0.10.0",
+      "entries": 15,
+      "generation": 7,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / desktop",
+      "exercise": "tab-button",
+      "phase": "run",
+      "guest": "0.10.0",
+      "entries": 15,
+      "generation": 6,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / desktop",
+      "exercise": "app-button",
+      "phase": "run",
+      "guest": "0.10.0",
+      "entries": 15,
+      "generation": 7,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / desktop",
+      "exercise": "pair-guard",
+      "phase": "run",
+      "guest": "0.10.0",
+      "entries": 17,
+      "generation": 10,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / desktop",
+      "exercise": "change",
+      "phase": "move",
+      "guest": "0.10.0",
+      "entries": 13,
+      "generation": 5,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / desktop",
+      "exercise": "change",
+      "phase": "return",
+      "guest": "0.10.0",
+      "entries": 14,
+      "generation": 12,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / desktop",
+      "exercise": "choose",
+      "phase": "run",
+      "guest": "0.10.0",
+      "entries": 18,
+      "generation": 6,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / desktop",
+      "exercise": "reflow",
+      "phase": "cold",
+      "guest": "0.10.0",
+      "entries": 11,
+      "generation": 8,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / desktop",
+      "exercise": "reflow",
+      "phase": "live",
+      "guest": "0.10.0",
+      "entries": 11,
+      "generation": 7,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / desktop",
+      "exercise": "upgrade-dev2",
+      "phase": "read",
+      "guest": "0.10.0",
+      "entries": 15,
+      "generation": 4,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / replay 1",
+      "exercise": "startup-only",
+      "phase": "run",
+      "guest": "0.10.0",
+      "entries": 7,
+      "generation": 2,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / replay 2",
+      "exercise": "startup-only",
+      "phase": "run",
+      "guest": "0.10.0",
+      "entries": 7,
+      "generation": 2,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / replay 3",
+      "exercise": "startup-only",
+      "phase": "run",
+      "guest": "0.10.0",
+      "entries": 7,
+      "generation": 2,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / replay 4",
+      "exercise": "startup-only",
+      "phase": "run",
+      "guest": "0.10.0",
+      "entries": 7,
+      "generation": 2,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / replay 5",
+      "exercise": "startup-only",
+      "phase": "run",
+      "guest": "0.10.0",
+      "entries": 7,
+      "generation": 2,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / replay 6",
+      "exercise": "startup-only",
+      "phase": "run",
+      "guest": "0.10.0",
+      "entries": 7,
+      "generation": 2,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / replay 7",
+      "exercise": "selection-full",
+      "phase": "run",
+      "guest": "0.10.0",
+      "entries": 10,
+      "generation": 12,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / replay 8",
+      "exercise": "selection-full",
+      "phase": "run",
+      "guest": "0.10.0",
+      "entries": 10,
+      "generation": 12,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / fresh import",
+      "exercise": "select",
+      "phase": "work",
+      "guest": "0.10.0",
+      "entries": 10,
+      "generation": 12,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / old source",
+      "exercise": "dev2",
+      "phase": "cold",
+      "guest": "0.9.0-dev.2",
+      "entries": 14,
+      "generation": 29,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / old source",
+      "exercise": "dev2",
+      "phase": "write",
+      "guest": "0.9.0-dev.2",
+      "entries": 14,
+      "generation": 26,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / package",
+      "exercise": "old",
+      "phase": "run",
+      "guest": "0.8",
+      "entries": 2,
+      "generation": 2,
+      "normal_s5_marker": false,
+      "prism_read_errors": 0,
+      "context": "legacy-marker-unavailable"
+    },
+    {
+      "set": "QEMU / package",
+      "exercise": "book",
+      "phase": "back08",
+      "guest": "0.8",
+      "entries": 2,
+      "generation": 2,
+      "normal_s5_marker": false,
+      "prism_read_errors": 0,
+      "context": "legacy-marker-unavailable"
+    },
+    {
+      "set": "QEMU / package",
+      "exercise": "book",
+      "phase": "echo/cold",
+      "guest": "0.10.0",
+      "entries": 14,
+      "generation": 29,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / package",
+      "exercise": "book",
+      "phase": "echo/write",
+      "guest": "0.10.0",
+      "entries": 14,
+      "generation": 26,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / package",
+      "exercise": "book",
+      "phase": "first",
+      "guest": "0.10.0",
+      "entries": 7,
+      "generation": 2,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / package",
+      "exercise": "book",
+      "phase": "journey/cold",
+      "guest": "0.10.0",
+      "entries": 57,
+      "generation": 58,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / package",
+      "exercise": "book",
+      "phase": "journey/reset",
+      "guest": "0.10.0",
+      "entries": 56,
+      "generation": 61,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / package",
+      "exercise": "book",
+      "phase": "journey/work",
+      "guest": "0.10.0",
+      "entries": 57,
+      "generation": 55,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / package",
+      "exercise": "book",
+      "phase": "read09",
+      "guest": "0.10.0",
+      "entries": 8,
+      "generation": 2,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / package",
+      "exercise": "book",
+      "phase": "second",
+      "guest": "0.10.0",
+      "entries": 7,
+      "generation": 2,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / prior",
+      "exercise": "dev1",
+      "phase": "cold",
+      "guest": "0.9.0-dev.1",
+      "entries": 15,
+      "generation": 31,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / prior",
+      "exercise": "dev1",
+      "phase": "write",
+      "guest": "0.9.0-dev.1",
+      "entries": 15,
+      "generation": 28,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / prior",
+      "exercise": "upgrade-dev1",
+      "phase": "read",
+      "guest": "0.10.0",
+      "entries": 16,
+      "generation": 4,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / files",
+      "exercise": "workspace",
+      "phase": "work",
+      "guest": "0.10.0",
+      "entries": 34,
+      "generation": 16,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / files",
+      "exercise": "full-volume",
+      "phase": "cold",
+      "guest": "0.10.0",
+      "entries": 4096,
+      "generation": 2,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / files",
+      "exercise": "full-volume",
+      "phase": "work",
+      "guest": "0.10.0",
+      "entries": 4096,
+      "generation": 2,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / browser",
+      "exercise": "downloads",
+      "phase": "work",
+      "guest": "0.10.0",
+      "entries": 12,
+      "generation": 18,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / browser",
+      "exercise": "tabs",
+      "phase": "cold",
+      "guest": "0.10.0",
+      "entries": 11,
+      "generation": 18,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / browser",
+      "exercise": "tabs",
+      "phase": "work",
+      "guest": "0.10.0",
+      "entries": 11,
+      "generation": 17,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / browser",
+      "exercise": "continuity",
+      "phase": "cold",
+      "guest": "0.10.0",
+      "entries": 12,
+      "generation": 23,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / browser",
+      "exercise": "continuity",
+      "phase": "work",
+      "guest": "0.10.0",
+      "entries": 12,
+      "generation": 20,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / browser",
+      "exercise": "identity",
+      "phase": "cold",
+      "guest": "0.10.0",
+      "entries": 12,
+      "generation": 23,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / browser",
+      "exercise": "identity",
+      "phase": "work",
+      "guest": "0.10.0",
+      "entries": 11,
+      "generation": 17,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / recovery",
+      "exercise": "focus",
+      "phase": "work",
+      "guest": "0.10.0",
+      "entries": 24,
+      "generation": 7,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / recovery",
+      "exercise": "context",
+      "phase": "cold",
+      "guest": "0.10.0",
+      "entries": 9,
+      "generation": 5,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / recovery",
+      "exercise": "context",
+      "phase": "files",
+      "guest": "0.10.0",
+      "entries": 9,
+      "generation": 5,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / recovery",
+      "exercise": "context",
+      "phase": "manual",
+      "guest": "0.10.0",
+      "entries": 11,
+      "generation": 9,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / recovery",
+      "exercise": "workbench",
+      "phase": "work",
+      "guest": "0.10.0",
+      "entries": 1029,
+      "generation": 21,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / recovery",
+      "exercise": "draft",
+      "phase": "preserve",
+      "guest": "0.10.0",
+      "entries": 8,
+      "generation": 5,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / recovery",
+      "exercise": "draft",
+      "phase": "recover",
+      "guest": "0.10.0",
+      "entries": 8,
+      "generation": 5,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / recovery",
+      "exercise": "draft",
+      "phase": "stop",
+      "guest": "0.10.0",
+      "entries": 8,
+      "generation": 3,
+      "normal_s5_marker": false,
+      "prism_read_errors": 0,
+      "context": "intentional-draft-stop"
+    },
+    {
+      "set": "QEMU / audio 1",
+      "exercise": "desk",
+      "phase": "clean",
+      "guest": "0.10.0",
+      "entries": 6,
+      "generation": 1,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / audio 1",
+      "exercise": "desk",
+      "phase": "cold",
+      "guest": "0.10.0",
+      "entries": 10,
+      "generation": 6,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / audio 1",
+      "exercise": "desk",
+      "phase": "write",
+      "guest": "0.10.0",
+      "entries": 10,
+      "generation": 6,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / audio 1",
+      "exercise": "dual",
+      "phase": "run",
+      "guest": "0.10.0",
+      "entries": 8,
+      "generation": 4,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / audio 2",
+      "exercise": "desk",
+      "phase": "clean",
+      "guest": "0.10.0",
+      "entries": 6,
+      "generation": 1,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / audio 2",
+      "exercise": "desk",
+      "phase": "cold",
+      "guest": "0.10.0",
+      "entries": 10,
+      "generation": 6,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / audio 2",
+      "exercise": "desk",
+      "phase": "write",
+      "guest": "0.10.0",
+      "entries": 10,
+      "generation": 6,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / audio 2",
+      "exercise": "dual",
+      "phase": "run",
+      "guest": "0.10.0",
+      "entries": 8,
+      "generation": 4,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / audio",
+      "exercise": "pause-seek-resume",
+      "phase": "run",
+      "guest": "0.10.0",
+      "entries": 8,
+      "generation": 4,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    },
+    {
+      "set": "QEMU / workshop",
+      "exercise": "tab",
+      "phase": "run",
+      "guest": "0.10.0",
+      "entries": 15,
+      "generation": 6,
+      "normal_s5_marker": true,
+      "prism_read_errors": 0
+    }
+  ]
+}

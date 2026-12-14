@@ -1,0 +1,8 @@
+# Byte-level teaching examples, exported receipts and immutable test snapshots.
+* -text
+*.pdf binary
+*.webp binary
+*.png binary
+*.jpg binary
+*.flac binary
+*.bin binary

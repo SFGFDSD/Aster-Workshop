@@ -1,0 +1,23 @@
+{
+  "events": {
+    "match focus shot 24": 528.5,
+    "Ctrl+V": 546.5,
+    "match paste shot 38": 633.6,
+    "match end shot 39": 640.5,
+    "Return a 2 0": 640.5,
+    "match typed shot 65": 803.3,
+    "Ctrl+A": 803.3,
+    "match selected shot 74": 859.4,
+    "Ctrl+C": 859.6,
+    "Ctrl+X": 904.4,
+    "match cleared shot 78": 977.8
+  },
+  "end_key": 633.6,
+  "readbacks": {
+    "original": 149.1,
+    "copy": 864.2,
+    "anchor": 904.4,
+    "cut": 953.0
+  },
+  "clock": "host monotonic seconds, relative to script start; screen samples are not latency bounds"
+}

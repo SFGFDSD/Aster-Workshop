@@ -1,0 +1,217 @@
+{
+  "samples": [
+    {
+      "name": "ready",
+      "host_observed_s": 12.478,
+      "host_frame_s": 12.544,
+      "guest_ms": 12018,
+      "player": {
+        "w": 480,
+        "h": 270,
+        "fit": "contain",
+        "time": 0,
+        "duration": 16,
+        "paused": true,
+        "muted": false,
+        "volume": 1,
+        "ready": 4,
+        "seeking": false,
+        "buffered": 0,
+        "frames": 0,
+        "dropped": 0,
+        "error": 0
+      },
+      "closest_gray": {
+        "index": 0,
+        "mad": 6.1517,
+        "runner": 1,
+        "runner_mad": 6.7578
+      }
+    },
+    {
+      "name": "playing",
+      "host_observed_s": 15.491,
+      "host_frame_s": 15.555,
+      "guest_ms": 15118,
+      "player": {
+        "w": 480,
+        "h": 270,
+        "fit": "contain",
+        "time": 2.343938647,
+        "duration": 16,
+        "paused": false,
+        "muted": false,
+        "volume": 1,
+        "ready": 4,
+        "seeking": false,
+        "buffered": 0,
+        "frames": 11,
+        "dropped": 3,
+        "error": 0
+      },
+      "closest_gray": {
+        "index": 38,
+        "mad": 4.5702,
+        "runner": 39,
+        "runner_mad": 5.1486
+      }
+    },
+    {
+      "name": "held",
+      "host_observed_s": 18.51,
+      "host_frame_s": 18.574,
+      "guest_ms": 18039,
+      "player": {
+        "w": 480,
+        "h": 270,
+        "fit": "contain",
+        "time": 4.153996115,
+        "duration": 16,
+        "paused": true,
+        "muted": false,
+        "volume": 1,
+        "ready": 4,
+        "seeking": false,
+        "buffered": 0,
+        "frames": 11,
+        "dropped": 3,
+        "error": 0
+      },
+      "closest_gray": {
+        "index": 79,
+        "mad": 5.9945,
+        "runner": 80,
+        "runner_mad": 6.5315
+      }
+    },
+    {
+      "name": "held-again",
+      "host_observed_s": 21.462,
+      "host_frame_s": 21.525,
+      "guest_ms": 21049,
+      "player": {
+        "w": 480,
+        "h": 270,
+        "fit": "contain",
+        "time": 4.153996115,
+        "duration": 16,
+        "paused": true,
+        "muted": false,
+        "volume": 1,
+        "ready": 4,
+        "seeking": false,
+        "buffered": 0,
+        "frames": 11,
+        "dropped": 3,
+        "error": 0
+      },
+      "closest_gray": {
+        "index": 79,
+        "mad": 5.9945,
+        "runner": 80,
+        "runner_mad": 6.5315
+      }
+    },
+    {
+      "name": "seek",
+      "host_observed_s": 24.452,
+      "host_frame_s": 24.517,
+      "guest_ms": 24058,
+      "player": {
+        "w": 480,
+        "h": 270,
+        "fit": "contain",
+        "time": 6.153996115,
+        "duration": 16,
+        "paused": true,
+        "muted": false,
+        "volume": 1,
+        "ready": 4,
+        "seeking": false,
+        "buffered": 0,
+        "frames": 11,
+        "dropped": 3,
+        "error": 0
+      },
+      "closest_gray": {
+        "index": 110,
+        "mad": 6.0485,
+        "runner": 111,
+        "runner_mad": 6.4821
+      }
+    },
+    {
+      "name": "resumed",
+      "host_observed_s": 27.554,
+      "host_frame_s": 27.62,
+      "guest_ms": 27158,
+      "player": {
+        "w": 480,
+        "h": 270,
+        "fit": "contain",
+        "time": 8.627844819,
+        "duration": 16,
+        "paused": false,
+        "muted": false,
+        "volume": 1,
+        "ready": 4,
+        "seeking": false,
+        "buffered": 0,
+        "frames": 11,
+        "dropped": 3,
+        "error": 0
+      },
+      "closest_gray": {
+        "index": 152,
+        "mad": 4.6665,
+        "runner": 153,
+        "runner_mad": 5.2602
+      }
+    },
+    {
+      "name": "end",
+      "host_observed_s": 36.542,
+      "host_frame_s": 36.609,
+      "guest_ms": 36079,
+      "player": {
+        "w": 480,
+        "h": 270,
+        "fit": "contain",
+        "time": 16,
+        "duration": 16,
+        "paused": true,
+        "muted": false,
+        "volume": 1,
+        "ready": 4,
+        "seeking": false,
+        "buffered": 0,
+        "frames": 39,
+        "dropped": 9,
+        "error": 0
+      },
+      "closest_gray": {
+        "index": 287,
+        "mad": 6.2412,
+        "runner": 0,
+        "runner_mad": 6.8739
+      }
+    }
+  ],
+  "rate": 44100,
+  "longest_internal_silence": [
+    184397,
+    525665
+  ],
+  "frames_before": 184397,
+  "frames_after": 433248,
+  "dma_starts_reported": [
+    0,
+    1,
+    1,
+    2,
+    2,
+    2,
+    2,
+    2
+  ]
+}

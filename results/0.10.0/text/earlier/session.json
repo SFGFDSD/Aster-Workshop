@@ -1,0 +1,34 @@
+{
+  "label": "VirtualBox IEM 992 MiB, X11; click into autofocused box before paste",
+  "warp": false,
+  "s5": true,
+  "fixed": "119dbcababf980f2d6ba75685aab293f58a0c97b001bf047ec391a7e3fafcda4",
+  "input_vdi": "500fedbc95489a643e2a12bc50242cf8ec8a7bfa99a4aea627e293b6d32c1c86",
+  "page": "e8eb0172129449799bfd2cfdc26738f8e0b446b7ce35c7c2eb65bfe313a2ec32",
+  "passed": false,
+  "target": "Fold 窗沿\n测试中文\na20",
+  "host": {
+    "original": "Fold 窗沿\n测试中文",
+    "copy": "Fold 窗沿\na20\n测试中文",
+    "anchor": "Clipboard anchor",
+    "cut": "Clipboard anchor"
+  },
+  "latched_at_seconds": {
+    "original": 149.0,
+    "copy": 764.1,
+    "anchor": 968.5,
+    "cut": 973.1
+  },
+  "reason": [
+    "copy",
+    "cut"
+  ],
+  "field_cleared": true,
+  "shots": {
+    "focus": 24,
+    "paste": 36,
+    "insert": 50,
+    "copied": 6,
+    "cut": 7
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "system": "9f9952c3e58b92fbc0fea00e125e1df0937be84f113f128869eb06813e9ebca3",
+  "base": "c2c24c74e22cc8052d4d55c5f4e5408751d2f024ffac367924ddc1a624f74d77",
+  "fixture": "03d6955e82b13d5adaead2176f78959060f079cd566c1dc003a63ec324e1b3e1",
+  "page": "ba9dfdc799bf07f63a9b40d4c8b25ef37620c36e70bda8b0607e3eb22ecf457e",
+  "stopped_vdi": "03d6955e82b13d5adaead2176f78959060f079cd566c1dc003a63ec324e1b3e1",
+  "stopped_generation": 1,
+  "stopped_entries": 2,
+  "normal_s5_marker": false,
+  "offline_prism_read_errors": 0,
+  "condition": "Prism locked read-only after IO or checksum error",
+  "outcome": "Page did not open before test deadline. The harness terminated QEMU. Exact trigger unknown.",
+  "passed": false,
+  "rechecks": [
+    {
+      "reimported": false,
+      "input_vdi": "03d6955e82b13d5adaead2176f78959060f079cd566c1dc003a63ec324e1b3e1",
+      "exercise": "startup-only",
+      "normal_s5_marker": true,
+      "generation": 2,
+      "entries": 7,
+      "initial_commit": true,
+      "drag_utf8_bytes": null
+    },
+    {
+      "reimported": false,
+      "input_vdi": "03d6955e82b13d5adaead2176f78959060f079cd566c1dc003a63ec324e1b3e1",
+      "exercise": "startup-only",
+      "normal_s5_marker": true,
+      "generation": 2,
+      "entries": 7,
+      "initial_commit": true,
+      "drag_utf8_bytes": null
+    },
+    {
+      "reimported": false,
+      "input_vdi": "03d6955e82b13d5adaead2176f78959060f079cd566c1dc003a63ec324e1b3e1",
+      "exercise": "startup-only",
+      "normal_s5_marker": true,
+      "generation": 2,
+      "entries": 7,
+      "initial_commit": true,
+      "drag_utf8_bytes": null
+    },
+    {
+      "reimported": false,
+      "input_vdi": "03d6955e82b13d5adaead2176f78959060f079cd566c1dc003a63ec324e1b3e1",
+      "exercise": "startup-only",
+      "normal_s5_marker": true,
+      "generation": 2,
+      "entries": 7,
+      "initial_commit": true,
+      "drag_utf8_bytes": null
+    },
+    {
+      "reimported": false,
+      "input_vdi": "03d6955e82b13d5adaead2176f78959060f079cd566c1dc003a63ec324e1b3e1",
+      "exercise": "startup-only",
+      "normal_s5_marker": true,
+      "generation": 2,
+      "entries": 7,
+      "initial_commit": true,
+      "drag_utf8_bytes": null
+    },
+    {
+      "reimported": false,
+      "input_vdi": "03d6955e82b13d5adaead2176f78959060f079cd566c1dc003a63ec324e1b3e1",
+      "exercise": "startup-only",
+      "normal_s5_marker": true,
+      "generation": 2,
+      "entries": 7,
+      "initial_commit": true,
+      "drag_utf8_bytes": null
+    },
+    {
+      "reimported": false,
+      "input_vdi": "03d6955e82b13d5adaead2176f78959060f079cd566c1dc003a63ec324e1b3e1",
+      "exercise": "full",
+      "normal_s5_marker": true,
+      "generation": 12,
+      "entries": 10,
+      "initial_commit": true,
+      "drag_utf8_bytes": 107
+    },
+    {
+      "reimported": false,
+      "input_vdi": "03d6955e82b13d5adaead2176f78959060f079cd566c1dc003a63ec324e1b3e1",
+      "exercise": "full",
+      "normal_s5_marker": true,
+      "generation": 12,
+      "entries": 10,
+      "initial_commit": true,
+      "drag_utf8_bytes": 107
+    },
+    {
+      "reimported": true,
+      "input_vdi": "293e6b84be3a22afaff95371e26754c2a4914ea9cf845e2f4b1b887e8c8e4186",
+      "exercise": "full",
+      "normal_s5_marker": true,
+      "generation": 12,
+      "entries": 10,
+      "initial_commit": true,
+      "drag_utf8_bytes": 107
+    }
+  ],
+  "drag_utf8_sha256": "6b4d685f9cbf2b9502a654b75a5a9df34d29694f30420936bc81946e3c5d1291"
+}

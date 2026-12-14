@@ -1,0 +1,21 @@
+[
+  {
+    "method": "POST",
+    "type": "multipart/form-data",
+    "body_bytes": 23746,
+    "parts": [
+      {
+        "name": "2.jpg",
+        "mime": "image/jpeg",
+        "bytes": 11581,
+        "sha256": "5555c6aedaea6a2f111035cb216c97a47ecaa0e543aa7f4f0d36d85a4ee72b2f"
+      },
+      {
+        "name": "10.jpg",
+        "mime": "image/jpeg",
+        "bytes": 11848,
+        "sha256": "f3f1dd7acb057bd81e99e6f80d6841c0a0f5ecca64b360eda639cb9c02f35cf8"
+      }
+    ]
+  }
+]

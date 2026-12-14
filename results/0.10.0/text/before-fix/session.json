@@ -1,0 +1,45 @@
+{
+  "environment": "VirtualBox / IEM / 992 MiB, X11, autofocus and Ctrl+End",
+  "fixed": "119dbcababf980f2d6ba75685aab293f58a0c97b001bf047ec391a7e3fafcda4",
+  "s5": true,
+  "warp": false,
+  "input_vdi": "500fedbc95489a643e2a12bc50242cf8ec8a7bfa99a4aea627e293b6d32c1c86",
+  "page": "e8eb0172129449799bfd2cfdc26738f8e0b446b7ce35c7c2eb65bfe313a2ec32",
+  "passed": false,
+  "reason": [
+    "cut"
+  ],
+  "host": {
+    "original": "Fold 窗沿\n测试中文",
+    "copy": "Fold 窗沿\n测试中文\na20",
+    "anchor": "Clipboard anchor",
+    "cut": "Clipboard anchor"
+  },
+  "first": {
+    "original": 151.4,
+    "copy": 714.1,
+    "anchor": 754.2,
+    "cut": 758.9
+  },
+  "last": {
+    "original": 151.4,
+    "copy": 714.1,
+    "anchor": 754.2,
+    "cut": 899.1
+  },
+  "observations": {
+    "original": 1,
+    "copy": 1,
+    "anchor": 1,
+    "cut": 36
+  },
+  "shots": {
+    "page": 26,
+    "focus": 27,
+    "paste": 36,
+    "end": 37,
+    "typed": 46,
+    "selected": 53
+  },
+  "field_cleared": null
+}

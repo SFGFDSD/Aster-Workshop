@@ -1,0 +1,29 @@
+{
+  "sources": "Synthetic 0.8 user volume only. Two documents, no snapshots.",
+  "source_08": "4b8bf3a4e3cb4e2ace801a37b4086412ff6b3df0381a9b8afd25bdb519725ac4",
+  "after_return_08": "4b8bf3a4e3cb4e2ace801a37b4086412ff6b3df0381a9b8afd25bdb519725ac4",
+  "migrate_input": "4b8bf3a4e3cb4e2ace801a37b4086412ff6b3df0381a9b8afd25bdb519725ac4",
+  "base_010": "c2c24c74e22cc8052d4d55c5f4e5408751d2f024ffac367924ddc1a624f74d77",
+  "replacement_010": "8e53bd62a8c25a5e5d82fabd976b98401b04be842334a0b91e4255692605b362",
+  "after_start_010": "ce02a1e8215d5af3001df012eefa38de6cb5dfa379ab6690a98d9ef02b65ef0d",
+  "entries": [
+    {
+      "path": "one.txt",
+      "mtime_utc": 1797208364,
+      "id": 1,
+      "type": "file",
+      "bytes": 5,
+      "sha256": "a7937b64b8caa58f03721bb6bacf5c78cb235febe0e70b1b84cd99541461a08e"
+    },
+    {
+      "path": "two.txt",
+      "mtime_utc": 1797208369,
+      "id": 2,
+      "type": "file",
+      "bytes": 6,
+      "sha256": "16367aacb67a4a017c8da8ab95682ccb390863780f7114dda0a0e0c55644c7c4"
+    }
+  ],
+  "legacy_shutdown": "QEMU exit + UI, no normal S5 marker in this old version",
+  "new_shutdown": "normal S5"
+}
